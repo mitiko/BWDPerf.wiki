@@ -108,3 +108,13 @@ Right now there's a simple not very efficient implementation of rANS as an entro
 
 #### 6.4.7.1 The BWD folder
 
+There are simple `BWDEncoder` and `BWDDecoder` classes that implement the `ICoder` and `IDecoder` interfaces and fit BWD into the pipeline.
+The `BWD` class is extracted and contains the logic to find an optimal dictionary.
+
+The `Options` class contains options for BWD and will soon be obsolete since BWD can automatically detect the best options (mainly word size).
+
+The Counting folder contains implementations of the counting component - counting repeated words. There is only one class but if a fundamentally different counting technique is discovered, I might implement another one.
+
+The Ranking folder contains different ranking functions.
+
+And the entities folder contains different types used by BWD. Mainly that is the `BWDictionary` and `BWDStream` types, which are contained in a `BWDBlock`. Also, a word and a ranked word type for storing words as references in the buffer instead of physical strings (this also ensures every word object exists somewhere in the buffer).
