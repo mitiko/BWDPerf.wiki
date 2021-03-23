@@ -1,7 +1,7 @@
 Here's some of the terminology used in some of the discussions and comments throughout the code.
 
 ### Entropy
-Entropy is a measure of information content. It's measured in bits per symbol. It's believed that the average entropy of English text is around 1 bit per symbol.
+Entropy is a measure of information content. It's measured in bits per symbol. It's believed that the true entropy of English text is around 1 bit per symbol and this is the goal of BWDPerf.
 ### Block / Buffer
 The BWD as a dictionary transform cannot compute a suboptimal dictionary on-line, it needs to buffer up data into blocks or buffers.
 ### Word
